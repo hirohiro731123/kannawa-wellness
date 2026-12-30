@@ -35,6 +35,14 @@ const LINKS = {
 // link と linkLabel は任意です（リンクが不要なら省略可）。
 // 新しいニュースを配列の先頭に追加すると、上に表示されます。
 const newsItems: { date: string; title: string; body: string; link?: string; linkLabel?: string; statusLabel?: string; isNew?: boolean }[] = [
+  {
+    date: "2026.12.30",
+    title: "元旦、ANAインターコンチネンタル別府でハンドパンワークショップを開催！",
+    body: "2027年元旦は、ANAインターコンチネンタル別府リゾート＆スパで、ハンドパンワークショップを開催させていただけることになりました。\n\nはち別府を練習会場に活動している鉄輪温泉ハンドパン部主催のイベントです。\n\n鉄輪の魅力、温泉だけではありません。\n\nNo Music, No Life\nNo Onsen, No Life",
+    link: "https://share.google/gigX3diXOX9cE7kHa",
+    linkLabel: "ホテル公式イベント案内を見る",
+    isNew: true,
+  },
 {
   date: "2026.10.20",
   title: "ハンドパン体験！Onsen meets Handpan! 10月31日開催",
